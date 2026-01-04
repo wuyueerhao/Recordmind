@@ -9,3 +9,6 @@ public/
 .idea
 *.iml
 .vscode/
+
+# pnpm
+.pnpm-debug.log*

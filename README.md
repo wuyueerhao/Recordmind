@@ -7,25 +7,25 @@
 ### 安装依赖
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### 清理缓存
 
 ```bash
-npm run clean
+pnpm run clean
 ```
 
 ### 生成静态文件
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 ### 启动本地服务器
 
 ```bash
-npm run server
+pnpm run server
 ```
 
 访问 http://localhost:4000 查看博客。
@@ -49,7 +49,7 @@ git push -u origin main
 3. 授权并选择你的 GitHub 仓库
 4. 配置构建设置：
    - **Framework preset**: 选择 `Hexo` 或 `None`
-   - **Build command**: `npm run build`
+   - **Build command**: `pnpm run build`
    - **Build output directory**: `public`
    - **Root directory**: `/` (默认)
 5. 点击 **Save and Deploy**
@@ -116,7 +116,7 @@ categories:
 ├── source/               # 源文件
 │   ├── _posts/          # 博客文章
 │   └── about/           # 关于页面等
-└── themes/              # 主题文件（通过 npm 安装时为空）
+└── themes/              # 主题文件（通过 pnpm 安装时为空）
 ```
 
 ## 技术栈

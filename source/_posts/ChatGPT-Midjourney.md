@@ -76,9 +76,9 @@ MIDJOURNEY_PROXY_URL=http://localhost:8080
 - 安装依赖
 
 ```
-npm install
-npm run build
-npm run start // #或者开发模式启动： npm run dev
+pnpm install
+pnpm run build
+pnpm run start // #或者开发模式启动： pnpm run dev
 ```
 
 #### 使用

@@ -1,7 +1,9 @@
 version: 2
 updates:
-- package-ecosystem: npm
+- package-ecosystem: npm  # 保持 npm，因为 Dependabot 还不完全支持 pnpm
   directory: "/"
   schedule:
     interval: daily
   open-pull-requests-limit: 20
+  # 注意：虽然项目使用 pnpm，但 Dependabot 仍使用 npm 生态系统
+  # 当 Dependabot 创建 PR 时，需要手动运行 `pnpm install` 来更新 pnpm-lock.yaml
